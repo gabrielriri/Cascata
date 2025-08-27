@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascatas, Especificidades e Combinadores</title>
+    <link rel="stylesheet" href="style.css">
+     
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1 class="macaco">Cascatas, Especificidades e Combinadores</h1>
+
+    <p> caso um mesmo titulo especifico ter a cor trocada mais de uma vez no css a cor que prevalece é a ultima designada </p>
+
+    <h1 class="EXEMPLO">EXEMPLO</h1>
+    <ul>
+        <li>.EXEMPLO{
+    color: brown;
+} <br>
+.EXEMPLO{
+    color: red;
+}</li>
+    </ul>
+    <p>(tem duas mopdificações de cor neste paragrafo mas o que mostra é o ultimo colocado)</p>
+    <p>essa regra só é quebrada quando espeficica mais a mudança no conteudo que voce quer modificar com a utilização de classes e id</p>
+
+    <div class="primeira">
+        <h1>EXEMPLO</h1>
+    </div>
+
+    <div>
+        <h1>EXEMPLO 2</h1>
+    </div>
+    <ul>
+        <li>.primeira h1 {
+    color: aquamarine;
+}
+<br>
+h1 {
+    color: blueviolet;
+}</li>
+    </ul>
+
+    <p>esses tiulos foram separados com um com classe e o outro sem nada logo o com classe pesa mais e não é modificado de forma geral</p> 
+
+    <p>tambem da para selecionar tiulos especificos com sinais e pseudas classes :
+    </p>
+
+    <ul>
+        <li>></li>
+        <li>+</li>
+        <li>~</li>
+        <li>:first-child</li>
+        <li>:lest-child</li>
+        <li>:nth:child(numero do filho)</li>
+    </ul>
+
+    
+</body>
+</html>
